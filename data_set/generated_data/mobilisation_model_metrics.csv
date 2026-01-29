@@ -1,0 +1,2 @@
+window_label_days,window_feature_days,n_students,dropout_rate,roc_auc,pr_auc,max_observed_activity_utc
+14,2,15000,0.8510666666666666,0.7004401541897894,0.9323710128542575,2026-01-05 22:52:00+00:00

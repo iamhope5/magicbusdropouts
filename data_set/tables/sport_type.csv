@@ -1,0 +1,16 @@
+sport_type_id,sport_name,sport_code,is_team_sport,description,created_at,updated_at,is_active,data_source
+1,Football,FTBL,true,Indoor and outdoor football,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+2,Basketball,BSKT,true,Indoor basketball,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+3,Boxing,BOXN,false,Non-contact boxing fitness,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+4,Rugby,RGBY,true,Tag rugby and touch rugby,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+5,Netball,NTBL,true,Indoor netball,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+6,Badminton,BDMN,false,Singles and doubles badminton,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+7,Table Tennis,TTNS,false,Table tennis,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+8,Athletics,ATHL,false,Running and track activities,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+9,Fitness Training,FITN,false,General fitness and gym work,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+10,Dance,DANC,false,Street dance and movement,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+11,Volleyball,VBAL,true,Indoor volleyball,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+12,Cricket,CRKT,true,Indoor cricket,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+13,Swimming,SWIM,false,Pool-based activities,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+14,Cycling,CYCL,false,Indoor and outdoor cycling,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic
+15,Martial Arts,MRTL,false,Various martial arts disciplines,2026-01-06T16:55:51.080Z,2026-01-06T16:55:51.080Z,true,dbldatagen_synthetic

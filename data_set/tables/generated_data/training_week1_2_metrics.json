@@ -1,0 +1,48 @@
+{
+  "roc_auc": 0.5224618859816935,
+  "pr_auc": 0.8235324679218385,
+  "sensitivity": 0.7676229508196721,
+  "specificity": 0.2764811490125673,
+  "top_features": [
+    {
+      "name": "progress_rows_14d",
+      "importance": 0.6228622085984683
+    },
+    {
+      "name": "lessons_touched_14d",
+      "importance": 0.593369505098968
+    },
+    {
+      "name": "quiz_attempts_14d",
+      "importance": 0.387955216312102
+    },
+    {
+      "name": "success_rate",
+      "importance": 0.23460391748638737
+    },
+    {
+      "name": "completed_cnt_14d",
+      "importance": 0.22848259760002032
+    },
+    {
+      "name": "sessions_14d",
+      "importance": 0.17969145839178793
+    },
+    {
+      "name": "low_score_attempts_14d",
+      "importance": 0.14295386665223056
+    },
+    {
+      "name": "failed_attempts_14d",
+      "importance": 0.14295386665223056
+    },
+    {
+      "name": "avg_session_mins",
+      "importance": 0.13400006257666935
+    },
+    {
+      "name": "max_gap_hours",
+      "importance": 0.09437839994901824
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "total_students_all": 14511,
+  "actual_dropout_rate_all": 0.039487285507546,
+  "total_students_recommended_stable": 686,
+  "actual_dropout_rate_recommended_stable": 0.4868804664723032,
+  "predicted_dropout_rate_recommended_stable@0.5": 0.5058309037900874,
+  "note": "recommended/stable are heuristic flags derived from week1-2 quiz behavior; see explanation in response."
+}
